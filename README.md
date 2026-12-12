@@ -2,7 +2,7 @@
 
 Full-stack developer and AI product builder shipping from **Kerala, India**. I turn real-world workflows—from AI-assisted exam grading and interactive QR dining to vehicle fleet rentals, WhatsApp booking engines, and biodiversity field guides—into fast, production-ready web applications.
 
-- **Portfolio:** [github.com/espranav10/portfolio](https://github.com/espranav10/portfolio)
+- **Portfolio:** [pranav-es.cv](https://pranav-es.cv/) · [GitHub Repo](https://github.com/espranav10/portfolio)
 - **Contact:** [espranav.computer@gmail.com](mailto:espranav.computer@gmail.com)
 
 ---
@@ -20,7 +20,7 @@ Full-stack developer and AI product builder shipping from **Kerala, India**. I t
 
 | Project | Description | Stack | Live URL |
 | :--- | :--- | :--- | :--- |
-| **Developer Portfolio** | Interactive project showcase with live previews, filters, search, and detail inspector | HTML5, CSS3, JavaScript | [GitHub Repo](https://github.com/espranav10/portfolio) |
+| **Developer Portfolio** | Interactive project showcase with live previews, filters, search, and detail inspector | HTML5, CSS3, JavaScript | [Live Site](https://pranav-es.cv/) · [GitHub Repo](https://github.com/espranav10/portfolio) |
 | **Momo Buggy — QR Table Ordering** | Dine-in QR table ordering storefront & kitchen `/admin` panel for Momo Buggy Chelakkara | Next.js 16, React 19, TypeScript, Supabase, Tailwind CSS v4 | [Live App](https://interactive-restaurant-qr-ordering.netlify.app/) · [Admin](https://interactive-restaurant-qr-ordering.netlify.app/admin) |
 | **Car Menu (+Admin Dashboard)** | Vehicle catalog with transmission/fuel filters, trip cost estimator & `#admin` portal | React 19, Vite 8, TypeScript, Supabase, Tailwind CSS v4 | [Live App](https://pranavs-car-menu.netlify.app/) · [Admin](https://pranavs-car-menu.netlify.app/#admin) |
 | **Massage & Wellness Studio** | Thrissur wellness studio treatment menu, WhatsApp booking flow & `/admin/` dashboard | TypeScript, Vite, Supabase, PLpgSQL | [Live App](https://massage-wellness-studio-whatsapbook.netlify.app/) · [Admin](https://massage-wellness-studio-whatsapbook.netlify.app/admin/) |
